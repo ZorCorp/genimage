@@ -1,0 +1,12 @@
+{
+  "name": "genimage",
+  "description": "Generate and edit images from a text prompt with OpenAI's gpt-image-2, billed to your own ChatGPT subscription via the Codex CLI — no API key, no per-image charge. Detects a missing or mis-scoped codex install, gates on login, and translates stale-token and quota failures into actionable errors.",
+  "version": "0.1.0",
+  "author": {
+    "name": "ZorCorp",
+    "url": "https://github.com/ZorCorp"
+  },
+  "commands": [
+    "./commands/"
+  ]
+}
